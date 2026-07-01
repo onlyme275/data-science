@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,gender,address,city,country,zip_code,registration_date,total_purchases,loyalty_points,status
+1001,John,Smith,john.smith@email.com,+1-555-0101,1985-03-15,Male,123 Maple Street,New York,USA,10001,2021-06-01,15,1500,Active
+1002,Emily,Johnson,emily.johnson@email.com,+1-555-0102,1990-07-22,Female,456 Oak Avenue,Los Angeles,USA,90001,2021-07-14,8,800,Active
+1003,Michael,Brown,michael.brown@email.com,+44-20-7946-0103,1978-11-05,Male,78 King's Road,London,UK,SW3 4NX,2021-08-20,22,2200,Active
+1004,Sarah,Davis,sarah.davis@email.com,+1-555-0104,1995-01-30,Female,321 Pine Lane,Chicago,USA,60601,2022-01-10,5,500,Active
+1005,David,Wilson,david.wilson@email.com,+61-2-5550-0105,1982-09-18,Male,9 George Street,Sydney,Australia,2000,2022-02-25,30,3000,VIP
+1006,Priya,Sharma,priya.sharma@email.com,+91-98765-43210,1993-04-12,Female,47 MG Road,Mumbai,India,400001,2022-03-05,12,1200,Active
+1007,Carlos,Garcia,carlos.garcia@email.com,+34-91-555-0107,1988-12-03,Male,Calle Mayor 15,Madrid,Spain,28013,2022-04-18,7,700,Active
+1008,Lisa,Martinez,lisa.martinez@email.com,+1-555-0108,1997-06-25,Female,654 Birch Blvd,Houston,USA,77001,2022-05-30,3,300,New
+1009,James,Taylor,james.taylor@email.com,+1-555-0109,1975-08-14,Male,888 Cedar Court,Phoenix,USA,85001,2020-11-11,45,4500,VIP
+1010,Aiko,Tanaka,aiko.tanaka@email.com,+81-3-5550-0110,1991-02-28,Female,3-5 Shibuya,Tokyo,Japan,150-0002,2023-01-07,2,200,New
