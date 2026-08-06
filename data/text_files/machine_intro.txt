@@ -1,0 +1,19 @@
+
+            Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn 
+            patterns from data and make predictions or decisions without being explicitly programmed for every task. 
+            Instead of following fixed rules, a machine learning model improves its performance by analyzing examples 
+            and identifying relationships within the data. The typical machine learning workflow begins with collecting 
+            and preparing data, followed by cleaning and preprocessing it to remove errors and handle missing values. 
+            The data is then divided into training and testing sets, where the training set is used to teach the model
+            and the testing set evaluates how well it performs on unseen data. Common machine learning algorithms include 
+            Linear Regression, Logistic Regression, Decision Trees, Random Forests, Support Vector Machines (SVM), K-Nearest 
+            Neighbors (KNN), and Neural Networks. Python is the most popular language for machine learning because of 
+            libraries such as NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, and PyTorch, which simplify data processing
+            , visualization, model building, and evaluation. Machine learning is widely applied in real-world systems, 
+            including spam email detection, fraud detection, medical diagnosis, recommendation systems, speech recognition, 
+            image classification, and autonomous vehicles. In cybersecurity, machine learning helps detect malicious network 
+            traffic, identify malware, recognize phishing attempts, and discover unusual user behavior that may indicate a
+            security breach. As the amount of available data continues to grow, machine learning has become an essential
+            technology for solving complex problems, automating decision-making, and extracting valuable insights across 
+            many industries.
+    
